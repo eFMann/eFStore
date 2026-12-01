@@ -1,0 +1,23 @@
+struct VsInput {
+    float2 pos   : POSITION;
+    float2 uv    : TEXCOORD0;
+    float4 color : COLOR;
+};
+
+struct VsOutput {
+    float4 pos   : S_POSITION;
+    float2 uv    : TEXCOORD0;
+    float4 color : COLOR;
+};
+
+VsOutput vs_main(VsInput input) {
+    VsOutput o;
+    o.pos   = float4(input.pos, 0.0, 1.0);
+    o.uv    = input.uv;
+    o.color = input.color;
+    return o;
+}
+
+float4 ps_main(VsOutput input) : S_TARGET_OUTPUT {
+    return input.color;
+}

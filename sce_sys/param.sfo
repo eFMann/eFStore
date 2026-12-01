@@ -1,0 +1,6 @@
+$OPENORBIS/bin/PkgTool.Core sfo new sce_sys/param.sfo \
+  --title "eFStore" \
+  --title-id "EFST00001" \
+  --app-ver "01.00" \
+  --system-ver "0x5050000" \
+  --category "gd"

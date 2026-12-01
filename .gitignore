@@ -1,0 +1,23 @@
+# Build output
+build/
+*.pkg
+*.bin
+*.self
+*.fself
+
+# Generated headers (rebuilt by tools)
+src/assets/
+src/font/
+shaders/*.h
+
+# Font file (user provides this)
+assets/fonts/
+
+# IDE
+.vscode/
+.idea/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
