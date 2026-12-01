@@ -1,21 +1,15 @@
 # Build output
-build/
+x64/
+src/x64/
+*.o
+*.elf
+*.oelf
+eboot.bin
+*.gp4
 *.pkg
-*.bin
-*.self
-*.fself
 
-# Generated headers (rebuilt by tools)
-src/assets/
-src/font/
-shaders/*.h
-
-# Font file (user provides this)
-assets/fonts/
-
-# IDE
-.vscode/
-.idea/
+# Visual Studio
+.vs/
 *.user
 
 # OS
